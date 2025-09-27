@@ -28,7 +28,13 @@ const AuthPage = () => {
       email: data.get("email"),
       password: data.get("password"),
     };
-    dispatch(register(userData));
+    try {
+      dispatch(register(userData));
+      setIsLogin(true);
+    } catch (error) {
+      console.error("register failed", error);
+    }
+    
   };
 
   const handleLoginSubmit = (e) => {

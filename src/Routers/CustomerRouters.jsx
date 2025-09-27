@@ -29,7 +29,7 @@ const CustomerRouters = () => {
         <Route path='/account/order/:orderId' element={<OrderDetail/>}></Route>    
         <Route path='/payment-success' element={<PaymentSuccess/>}></Route>    
         <Route path='/profile' element={<Profile/>}></Route>    
-         
+        
           
           
          
