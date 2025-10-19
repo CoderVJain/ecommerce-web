@@ -12,7 +12,7 @@ import {
   TabList,
   TabPanel,
   TabPanels,
-} from "@headlessui/react";
+} from "@headlessui/react"; 
 import {
   Bars3Icon,
   MagnifyingGlassIcon,
@@ -597,3 +597,4 @@ export default function Navigation() {
     </div>
   );
 }
+
