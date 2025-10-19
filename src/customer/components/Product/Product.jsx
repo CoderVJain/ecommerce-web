@@ -615,7 +615,7 @@ export default function Product() {
                       </div>
                     </DisclosurePanel>
                   </Disclosure>
-                ))}
+                ))} 
               </form>
 
               {/* Product grid */}

@@ -14,18 +14,6 @@ const HomePage = () => {
           <HomeSectionCarousel sectionName="Mens Kurta"/>
         </div>
 
-        {/* If you want others also full width, keep them outside a fixed-width container */}
-        <div className="w-full">
-          <HomeSectionCarousel sectionName="mens_kurta"/>
-        </div>
-
-        <div className="w-full">
-          <HomeSectionCarousel sectionName="mens_kurta"/>
-        </div>
-
-        <div className="w-full">
-          <HomeSectionCarousel sectionName="mens_kurta"/>
-        </div>
       </div>
     </div>
   )
