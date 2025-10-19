@@ -3,7 +3,7 @@ import { TextField, Button, Grid } from "@mui/material";
 import AddressCard from "../AddressCard/AddressCard";
 import { useDispatch, useSelector } from "react-redux";
 import { createOrder } from "../../../State/Order/orderSlice";
-import { getAddresses, saveAddress } from "../../../State/Address/addressSlice";
+import { getAddresses } from "../../../State/Address/addressSlice";
 import { useNavigate } from "react-router-dom";
 
 const AddDeliveryForm = () => {
@@ -40,7 +40,7 @@ const AddDeliveryForm = () => {
     };
 
     // Save address in Redux and backend
-    dispatch(saveAddress(address));
+    // dispatch(saveAddress(address));
     dispatch(createOrder({ address, navigate }));
   };
 
