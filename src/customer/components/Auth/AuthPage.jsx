@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { FaFacebookF, FaGoogle } from "react-icons/fa";
 import { TextField } from "@mui/material";
 import { useDispatch, useSelector } from "react-redux";
-import { getUser, login, register } from "../../../State/Auth/authSlice";
+import { getUser, login, registerUser } from "../../../State/Auth/authSlice";
 import { useNavigate } from "react-router-dom";
 
 const AuthPage = () => {
@@ -29,7 +29,7 @@ const AuthPage = () => {
       password: data.get("password"),
     };
     try {
-      dispatch(register(userData));
+      dispatch(registerUser(userData));
       setIsLogin(true);
     } catch (error) {
       console.error("register failed", error);
@@ -37,7 +37,7 @@ const AuthPage = () => {
     
   };
 
-  const handleLoginSubmit = (e) => {
+  const handleLoginSubmit = async (e) => {
     e.preventDefault();
     const data = new FormData(e.currentTarget);
     const userData = {
@@ -45,8 +45,7 @@ const AuthPage = () => {
       password: data.get("password"),
     };
     try {
-      
-      dispatch(login(userData)); 
+      await dispatch(login(userData)); 
       navigate("/");
     } catch (error) {
       console.error("Login failed:", error); 

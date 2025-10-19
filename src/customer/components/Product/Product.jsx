@@ -23,10 +23,11 @@ import {
 import ProductCard from "./ProductCard.jsx";
 import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
-import { findProducts } from "../../State/Product/productSlice.jsx";
+
 import { Pagination } from "@mui/material";
-import { API_BASE_URL } from "../config/api_config.jsx";
-import { getFilters } from "../../State/Product/productService.jsx";
+// import { API_BASE_URL } from "../config/api_config.jsx";
+import { getFilters } from "../../../State/Product/productService.jsx";
+import { findProducts } from "../../../State/Product/productSlice.jsx";
 
 const sortOptions = [
   { name: "Price: Low to High", href: "#", current: false },

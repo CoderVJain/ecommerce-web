@@ -4,8 +4,13 @@ import { API_BASE_URL } from '../../customer/config/api_config';
 
 
 // Register user
-const register = async (userData) => {
+const registerUser = async (userData) => {
   const response = await axios.post(`${API_BASE_URL}/auth/signup`, userData);
+  return response.data;
+};
+
+const registerAdmin = async (userData) => {
+  const response = await axios.post(`${API_BASE_URL}/auth/admin/signup`, userData);
   return response.data;
 };
 
@@ -31,7 +36,8 @@ const logout = async () => {
 };
 
 const authService = {
-  register,
+  registerUser,
+  registerAdmin,
   login,
   getUser,
   logout,
