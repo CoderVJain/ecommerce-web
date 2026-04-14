@@ -29,7 +29,7 @@ A fully-featured, full-stack ready E-Commerce platform built with modern web tec
 - **Advanced Navigation & Routing**: Deep linking to product categories, secure paths, and dynamic breadcrumbs.
 - **Product Discovery**: Detailed product pages with image galleries, sizes, color selections, and reviews.
 - **Cart & Checkout Flow**: Intuitive shopping cart, multi-step checkout process, order summary, and payment integration.
-- **Order Management & Tracking**: Customers can check order statuses, review past purchases, and manage addresses.
+- **Order Management & Tracking**: Customers can check order status, review past purchases, and manage addresses.
 - **User Authentication**: Secure Login/Register flows with protected profile and account areas.
 
 ### 🛡️ Admin Dashboard (`/admin`)
