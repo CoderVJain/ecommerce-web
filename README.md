@@ -9,15 +9,16 @@ A fully-featured, full-stack ready E-Commerce platform built with modern web tec
 ### Customer Features
 
 #### Home Page
-![Home Page](./public/screenshots/ecommerce_home_mockup_1776143517468.png)
+![Home Page](./public/screenshots/home.png)
+![Home Page 2](./public/screenshots/home-2.png)
 
 #### Product Details Page
-![Product Page](./public/screenshots/ecommerce_product_mockup_1776143545856.png)
+![Product Page](./public/screenshots/product-detail.png)
 
 ### Administrative Dashboard
 
 #### Admin Analytics & Management
-![Admin Dashboard](./public/screenshots/ecommerce_admin_mockup_1776143560207.png)
+![Admin Dashboard](./public/screenshots/admin.png)
 
 ---
 
@@ -107,6 +108,3 @@ src/
 └── main.jsx                # DOM Injection
 ```
 
-## 📜 License
-
-This project is open-sourced and created for demonstration and learning purposes.
